@@ -1,0 +1,20 @@
+{
+  "name": "banal",
+  "package": "banal",
+  "version": "1.0.0",
+  "title": "مكتبة banal — مكتبة banal للغة APL للغة APL",
+  "description": "مكتبة banal للغة APL. كلمات عربية للغة APL تلف حزمة banal.",
+  "entry": "banal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "banal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "banal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-banal"
+}
